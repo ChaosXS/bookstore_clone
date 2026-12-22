@@ -38,3 +38,8 @@ Os recursos usam viewsets e serializers; o recurso de livros exige autenticaçã
 
 Projeto de estudo. O fluxo de instalação deve ser validado no ambiente local; antes de publicar, revise a configuração de segurança e credenciais de desenvolvimento. O arquivo Compose referencia um build local, mas não há Dockerfile na raiz atualmente.
 
+## Permissões e testes
+A consulta do catálogo é pública; escrita de categorias e produtos requer usuário da equipe (staff). Pedidos exigem autenticação: clientes acessam somente seus próprios pedidos, e o servidor define o proprietário. Para criar um pedido, envie {"product_ids": [1, 2]} (IDs de produtos ativos; resposta contém a representação de product). Execute python manage.py test order product com um banco de teste. Use configurações de produção e revise as permissões antes de expor o serviço.
+
+## Revisão local — 22/12/2026
+Seis testes de regressão de acesso e criação de pedidos/catálogo passaram no Django com banco SQLite descartável.
