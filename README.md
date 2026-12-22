@@ -1,0 +1,37 @@
+# Bookstore API
+
+API REST de uma livraria, desenvolvida em Python com Django e Django REST Framework. O projeto reúne um catálogo de livros, produtos e categorias, além de módulos para pedidos.
+
+## Tecnologias
+- Python, Django 5.1 e Django REST Framework
+- PostgreSQL e dj-database-url
+- Docker Compose e arquivos de configuração para implantação
+
+## Recursos implementados
+| Recurso | Rota |
+| --- | --- |
+| Livros | `/api/v1/book/` |
+| Autores | `/api/v1/author/` |
+| Produtos | `/api/v1/product/` |
+| Categorias | `/api/v1/category/` |
+| Pedidos | `/api/v1/order/` |
+| Administração | `/admin/` |
+
+Os recursos usam viewsets e serializers; o recurso de livros exige autenticação no código atual.
+
+## Executar localmente
+1. Clone o repositório: `git clone https://github.com/ChaosXS/bookstore_clone.git`.
+2. Entre na pasta `bookstore_clone` e crie um ambiente virtual Python.
+3. Instale as dependências: `pip install -r requirements.txt`.
+4. Configure um banco PostgreSQL de desenvolvimento e a variável de ambiente `DATABASE_URL`.
+5. Execute `python manage.py migrate` e `python manage.py runserver`.
+6. Abra `http://127.0.0.1:8000/api/v1/`.
+
+## Estrutura
+- `book/`: livros e autores.
+- `product/`: produtos e categorias.
+- `order/`: pedidos.
+- `bookstore/`: configuração e rotas do Django.
+
+Projeto de estudo. O fluxo de instalação deve ser validado no ambiente local; antes de publicar, revise a configuração de segurança e credenciais de desenvolvimento. O arquivo Compose referencia um build local, mas não há Dockerfile na raiz atualmente.
+
