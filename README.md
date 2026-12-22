@@ -1,5 +1,8 @@
 # Bookstore API
 
+![Python](https://img.shields.io/badge/Python-7C3AED?style=for-the-badge&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-7C3AED?style=for-the-badge&logo=django&logoColor=white) ![REST API](https://img.shields.io/badge/REST%20API-7C3AED?style=for-the-badge) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-7C3AED?style=for-the-badge&logo=postgresql&logoColor=white)
+
+
 API REST de uma livraria, desenvolvida em Python com Django e Django REST Framework. O projeto reúne um catálogo de livros, produtos e categorias, além de módulos para pedidos.
 
 ## Tecnologias
